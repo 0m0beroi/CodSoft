@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio — Om Oberoi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+  <div class="brand">Om Oberoi</div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-controls">
+        <button id="themeToggle" class="btn" aria-pressed="false" aria-label="Toggle dark mode">
+          <!-- Moon (shown when light) and Sun (shown when dark) -->
+          <svg class="icon icon-moon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" fill="currentColor"/>
+          </svg>
+          <svg class="icon icon-sun" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6.76 4.84l-1.8-1.79L3.17 4.84l1.79 1.8 1.8-1.8zM1 13h3v-2H1v2zm10 9h2v-3h-2v3zM20.24 4.84l1.79-1.79-1.79-1.79-1.8 1.79 1.8 1.79zM23 11v2h-3v-2h3zM4.22 19.78l1.79-1.79-1.79-1.79-1.8 1.79 1.8 1.79zM12 6a6 6 0 100 12 6 6 0 000-12zM19.78 19.78l1.79-1.79-1.79-1.79-1.8 1.79 1.8 1.79z" fill="currentColor"/>
+          </svg>
+        </button>
+        <button class="nav-toggle" aria-label="Open menu">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-content">
+  <h1>Hello, I'm Om Oberoi</h1>
+  <p class="tagline">Aspiring Web Developer building simple, accessible web experiences.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn ghost" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-image">
+  <div class="avatar"><img src="assets/Profile.jpg" alt="Om Oberoi avatar" style="width:100%;height:100%;border-radius:50%;object-fit:cover;"/></div>
+      </div>
+    </section>
+
+    <section class="about container" id="about">
+      <h2>About</h2>
+      <div class="about-inner">
+        <div class="about-photo">
+          <img src="assets/Profile.jpg" alt="Profile photo" />
+        </div>
+        <div class="about-text">
+          <p>
+            I'm a motivated student and aspiring web developer with experience building small
+            websites and UI components. I enjoy writing clean HTML/CSS, learning JavaScript,
+            and improving accessibility and performance.
+          </p>
+          <p>
+            Currently looking for a Level 1 internship where I can contribute to real projects,
+            learn from a team, and grow my front-end skills.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills container" id="skills">
+      <h2>Skills</h2>
+      <ul class="skill-list">
+        <li>HTML5 &amp; Semantic Markup</li>
+        <li>Responsive CSS (Flexbox & Grid)</li>
+        <li>Vanilla JavaScript (ES6+)</li>
+        <li>Version Control (Git)</li>
+        <li>Basic Accessibility</li>
+      </ul>
+    </section>
+
+    <section class="projects container" id="projects">
+      <h2>Projects</h2>
+      <div class="project-grid">
+        <article class="project-card">
+          <img src="https://via.placeholder.com/400x250" alt="Project screenshot" />
+          <h3>Wi-Fi Range Extender</h3>
+          <p>A small responsive website built with HTML, CSS and a tiny bit of JS for interactivity.</p>
+          <a class="btn" href="#" aria-label="View Project One">Live →</a>
+        </article>
+
+        <article class="project-card">
+          <img src="https://via.placeholder.com/400x250" alt="Project screenshot" />
+          <h3>Wearable Oscilloscope Smartwatch</h3>
+          <p>A UI component library exercise focusing on reusable CSS and accessibility.</p>
+          <a class="btn" href="#" aria-label="View Project Two">Live →</a>
+        </article>
+
+        <article class="project-card">
+          <img src="https://via.placeholder.com/400x250" alt="Project screenshot" />
+          <h3>Project Three</h3>
+          <p>Simple interactive JavaScript app demonstrating DOM manipulation and state.</p>
+          <a class="btn" href="#" aria-label="View Project Three">Live →</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="resume container" id="resume">
+      <h2>Resume</h2>
+      <p>Download a PDF copy of my resume (placeholder).</p>
+  <a class="btn primary" id="downloadResume" href="assets/Resume.pdf" download>Download Resume</a>
+    </section>
+
+    <section class="contact container" id="contact">
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <!-- To enable real submissions, replace the action URL with your Formspree endpoint (e.g. https://formspree.io/f/{your-id}) -->
+        <form id="contactForm" method="POST" action="https://formspree.io/f/your-form-id">
+          <input type="hidden" name="_subject" value="New message from portfolio site" />
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required />
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required />
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button class="btn primary" type="submit">Send Message</button>
+          <p class="form-status" aria-live="polite"></p>
+        </form>
+
+        <div class="contact-info">
+          <p>Email: <a href="mailto:omoberoi2004@gmail.com">omoberoi2004@gmail.com</a></p>
+          <p>Phone: <a href="tel:+918081378585">+91 8081378585</a></p>
+          <p>Location: Lucknow, India</p>
+          <p>GitHub: <a href="https://github.com/0m0beroi" target="_blank" rel="noopener">https://github.com/0m0beroi</a></p>
+          <p>LinkedIn: <a href="https://www.linkedin.com/in/0m0beroi/" target="_blank" rel="noopener">https://www.linkedin.com/in/0m0beroi/</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+  <p>© <span id="year"></span> Om Oberoi. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">GitHub</a>
+        <a href="#">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
