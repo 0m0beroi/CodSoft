@@ -1,0 +1,32 @@
+/* Light theme styles matching the enhanced layout */
+* { box-sizing:border-box; padding:0; margin:0; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial; }
+
+body { background: linear-gradient(180deg,#dffaf6,#bff5ef); color:#222; }
+.wrapper { min-height:100vh; display:flex; align-items:center; justify-content:center; padding:28px; }
+.container { width:100%; max-width:980px; }
+.header-container { display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; }
+.header-container h1 { color:#0b5; font-weight:600; }
+
+.main-row { display:flex; gap:20px; align-items:flex-start; }
+.calculator { background: #fff; padding:18px; border-radius:14px; box-shadow: 0 8px 24px rgba(13,38,30,0.08); width:360px; }
+.display-row { display:flex; flex-direction:column; gap:8px; margin-bottom:12px; }
+.small-display { background:transparent; color:#556; border:none; font-size:0.85rem; padding:6px 10px; text-align:right; }
+.main-display { background:transparent; color:#0b2; border:none; font-size:1.5rem; padding:6px 10px; text-align:right; }
+.buttons-grid { display:grid; grid-template-columns: repeat(4,1fr); gap:10px; }
+.buttons-grid input[type="button"] { background:#f4f7f6; color:#213; border-radius:10px; padding:14px 8px; cursor:pointer; border:none; transition: transform .06s ease, box-shadow .12s ease; font-size:1rem; }
+.buttons-grid input[type="button"]:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(34,50,40,0.06); }
+.buttons-grid input[type="button"].equals { background:#19a974; color:#fff; font-weight:600; }
+.buttons-grid input[type="button"].wide { grid-column: span 2; }
+.buttons-grid input[type="button"].clear-red { background:#ff6b6b; color:#fff; }
+
+.history { background:rgba(17,93,78,0.06); border-radius:12px; padding:12px; width:320px; max-height:420px; overflow:auto; }
+.history-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; }
+.history h2 { font-size:1rem; margin:0; color:#054; }
+.history button { background:transparent; color:#054; border:1px solid rgba(5,68,60,0.08); padding:6px 10px; border-radius:8px; cursor:pointer; }
+.history li { padding:8px 6px; border-radius:6px; font-size:0.95rem; color:#033; margin-bottom:6px; background:rgba(3,44,38,0.04); }
+
+@media (max-width:900px) {
+  .main-row { flex-direction:column; }
+  .history { width:100%; }
+  .calculator { width:100%; }
+}

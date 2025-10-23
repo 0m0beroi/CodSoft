@@ -1,0 +1,47 @@
+/* Dark theme styles - modernized layout */
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  -webkit-appearance: none;
+}
+
+::placeholder { color: rgba(255,255,255,0.6); }
+
+body { background: #0f0f10; color: #fff; }
+
+.wrapper { min-height: 100vh; display:flex; align-items:center; justify-content:center; padding:32px; }
+
+.container { width:100%; max-width:980px; }
+
+.header-container { display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; }
+.header-container h1 { font-weight:600; font-size:1.25rem; }
+
+.main-row { display:flex; gap:20px; align-items:flex-start; }
+
+.calculator { background: linear-gradient(180deg, #161616, #111); padding:18px; border-radius:14px; box-shadow: 0 8px 30px rgba(0,0,0,0.6); width:360px; }
+
+.display-row { display:flex; flex-direction:column; gap:8px; margin-bottom:12px; }
+.small-display { background:transparent; color:rgba(255,255,255,0.7); border:none; font-size:0.85rem; padding:6px 10px; text-align:right; }
+.main-display { background:transparent; color:#fff; border:none; font-size:1.5rem; padding:6px 10px; text-align:right; }
+
+.buttons-grid { display:grid; grid-template-columns: repeat(4, 1fr); gap:10px; }
+.buttons-grid input[type="button"] { background:#2f3332; color:#fff; border-radius:10px; padding:14px 8px; cursor:pointer; border:none; transition: transform .08s ease, background .12s ease; font-size:1rem; }
+.buttons-grid input[type="button"]:hover { transform: translateY(-2px); background:#4b4f4e; }
+.buttons-grid input[type="button"].equals { background:#ff9f1c; color:#111; font-weight:600; }
+.buttons-grid input[type="button"].wide { grid-column: span 2; }
+.buttons-grid input[type="button"].clear-red { background:#ff4b4b; color:#fff; }
+
+.history { background:rgba(255,255,255,0.02); border-radius:12px; padding:12px; width:320px; max-height:420px; overflow:auto; }
+.history-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; }
+.history h2 { font-size:1rem; margin:0; }
+.history button { background:transparent; color:#ddd; border:1px solid rgba(255,255,255,0.06); padding:6px 10px; border-radius:8px; cursor:pointer; }
+.history ul { list-style:none; max-height:360px; overflow:auto; padding-right:6px; }
+.history li { padding:8px 6px; border-radius:6px; font-size:0.95rem; color:#ddd; margin-bottom:6px; background:rgba(255,255,255,0.02); }
+
+@media (max-width:900px) {
+  .main-row { flex-direction:column; }
+  .history { width:100%; }
+  .calculator { width:100%; }
+}
